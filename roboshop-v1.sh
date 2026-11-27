@@ -8,6 +8,7 @@ hosted_zone_id="Z07296471I6F0WMVT726J"
 
 for instance in $@
 do
-
+   echo "Creating instance: $instance"
+ 
 
 done
